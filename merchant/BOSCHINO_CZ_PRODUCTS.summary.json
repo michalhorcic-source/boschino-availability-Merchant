@@ -1,27 +1,27 @@
 {
-  "generated_at_utc": "2026-12-30T12:28:13.813092+00:00",
+  "generated_at_utc": "2026-12-31T12:50:35.367904+00:00",
   "source": "Google Merchant API processed products",
   "content_language": "cs",
   "feed_label": "CZK_105791684939",
   "processed_products": 51886,
   "matching_market_products": 51884,
   "availability_counts": {
-    "out_of_stock": 14883,
-    "backorder": 8894,
-    "in_stock": 28107
+    "out_of_stock": 14887,
+    "backorder": 8881,
+    "in_stock": 28116
   },
-  "purchasable_before_validation": 37001,
+  "purchasable_before_validation": 36997,
   "skipped_invalid_rows": 11,
   "missing_required_fields": {
     "image_link": 5,
     "title": 6
   },
-  "exported_products": 36990,
+  "exported_products": 36986,
   "purchasable_availability": [
     "backorder",
     "in_stock",
     "preorder"
   ],
-  "sha256": "52ac00a823fe83d753509793f4d66cce493c40dba55b734e725d5af3042fc8dd",
-  "bytes": 83685071
+  "sha256": "573dbde2600ff60505a7c3ea7e91bab5a691d9b9ab33b8b814446b2b46d05faf",
+  "bytes": 83676412
 }
